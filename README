@@ -1,0 +1,38 @@
+# Maritime SAR Dataset
+
+## Overview
+
+This repository provides supplementary datasets, computational results, and Python scripts associated with the study on patrol-based ship–drone collaborative maritime search and rescue (SAR).
+
+## Repository Contents
+
+### 1. Pareto Solution Sets
+
+The Pareto solution sets obtained by KSAGA for nine computational planning instances are provided in the following files:
+
+- `KSAGA_Pareto_R20x20_B2_DEN1.xlsx` to `KSAGA_Pareto_R20x20_B2_DEN3.xlsx`
+- `KSAGA_Pareto_R5x5_B8_DEN1.xlsx` to `KSAGA_Pareto_R5x5_B8_DEN3.xlsx`
+- `KSAGA_Pareto_R10x10_B4_DEN1.xlsx` to `KSAGA_Pareto_R10x10_B4_DEN3.xlsx`
+
+The file names distinguish different spatial grid configurations, rescue-base settings, and planning demand settings.
+
+### 2. SAR Scenario Data and Generation
+
+- `SAR_16_demand_points_8_scenarios.xlsx`: SAR scenario data involving 16 demand points and eight scenarios.
+- `generate_SAR_drift_scenarios.py`: Python script for generating SAR drift scenarios.
+
+### 3. Algorithm Performance Evaluation
+
+- `HV_SP_QM_9cases_results.xlsx`: Algorithm performance metrics for the nine planning instances.
+- `compute_hv_sp_qm.py`: Python script for computing the HV, SP, and QM metrics.
+- `wilcoxon_cliffs_9_instances.xlsx`: Wilcoxon statistical test and Cliff's delta effect size results.
+
+### 4. Decision Analysis and Sensitivity Analysis
+
+- `KSAGA_TOPSIS_9_cases.xlsx`: TOPSIS-based decision analysis results for the nine planning instances.
+- `Sensitivity.xlsx`: Sensitivity analysis data.
+- `Appendix_D.xlsx`: Supplementary data associated with Appendix D of the manuscript.
+
+## Data Availability
+
+The datasets and scripts are provided to enhance the transparency and reproducibility of the computational experiments reported in the manuscript.
